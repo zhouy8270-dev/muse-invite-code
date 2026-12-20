@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zhouy8270-dev.github.io/muse-invite-code/sitemap.xml
